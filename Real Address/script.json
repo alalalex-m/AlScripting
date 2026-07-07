@@ -1,0 +1,47 @@
+{
+  "description" : "Generate realistic random addresses for testing and development. Supports 50+ countries with multiple languages.",
+  "runInApp" : true,
+  "version" : "1.0.0",
+  "icon" : "mappin.and.ellipse",
+  "iconImage" : null,
+  "permissions" : [
+    "network"
+  ],
+  "entry" : "index.tsx",
+  "intentInputTypes" : [
+
+  ],
+  "localizedDescriptions" : {
+    "de" : "Generiert zufällige realistische Adressen für Tests und Entwicklung.",
+    "ru" : "Генерирует случайные реалистичные адреса для тестирования и разработки.",
+    "pt" : "Gera endereços realistas aleatórios para testes e desenvolvimento.",
+    "it" : "Genera indirizzi realistici casuali per test e sviluppo.",
+    "zh" : "为测试和开发生成逼真的随机地址，支持50+国家和多种语言。",
+    "en" : "Generate realistic random addresses for testing and development. Supports 50+ countries.",
+    "fr" : "Génère des adresses réalistes aléatoires pour les tests et le développement.",
+    "es" : "Genera direcciones realistas aleatorias para pruebas y desarrollo.",
+    "ja" : "テストと開発のためのリアルなランダムアドレスを生成します。50以上の国に対応。"
+  },
+  "color" : "rgba(184, 158, 128,1)",
+  "localizedNames" : {
+    "de" : "Real Address",
+    "ru" : "Real Address",
+    "pt" : "Real Address",
+    "it" : "Real Address",
+    "zh" : "真实地址",
+    "en" : "Real Address",
+    "fr" : "Real Address",
+    "es" : "Real Address",
+    "ja" : "リアルアドレス"
+  },
+  "author" : {
+    "homepage" : null,
+    "name" : "AlxXxlA",
+    "email" : null
+  },
+  "contributors" : [
+
+  ],
+  "remoteResource" : null,
+  "name" : "Real Address"
+}
